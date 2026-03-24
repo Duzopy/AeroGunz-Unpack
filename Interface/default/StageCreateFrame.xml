@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML ID="StageList">
+	<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+	<FRAME item="StageCreateFrame">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>300</W>
+			<H>200</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<RESIZABLE>false</RESIZABLE>
+		<VISIBLE>false</VISIBLE>
+	</FRAME>
+
+	<PICTURE item ="PanelRoom" parent="StageCreateFrame">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>300</W>
+			<H>200</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<STRETCH/>
+		<BITMAP>panelroom.png</BITMAP>
+	</PICTURE>
+	
+	
+
+	
+	<EDIT item="StageName" parent="StageCreateFrame">
+		<EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>14</X>
+			<Y>75</Y>
+			<W>149</W>
+			<H>22</H>
+		</BOUNDS>
+		<TEXT>GUNZ HISPANO</TEXT> <!-- 신나는 건즈 한판 어때요?? -->
+		<MAXLENGTH>32</MAXLENGTH>
+	</EDIT>
+	<EDIT item="StagePassword" parent="StageCreateFrame">
+		<EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>172</X>
+			<Y>73</Y>
+			<W>122</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<MAXLENGTH>32</MAXLENGTH>
+	</EDIT>
+
+	<BMBUTTON item="StageCreateBtn" parent="StageCreateFrame">
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>30</X>
+			<Y>140</Y>
+			<W>247</W>
+			<H>70</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">aceptar.png</BITMAP>
+		<BITMAP type="over">aceptar_on.png</BITMAP>
+		<BITMAP type="down">aceptar.png</BITMAP>
+		<TEXT></TEXT>
+	</BMBUTTON>
+
+	<BMBUTTON item="ParentClose" parent="StageCreateFrame">
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>		
+		<BOUNDS>
+			<X>267</X>
+			<Y>4</Y>
+			<W>22</W>
+			<H>22</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">saalir.png</BITMAP>
+		<BITMAP type="over">saalir_on.png</BITMAP>
+		<BITMAP type="down">saalir.png</BITMAP>
+		<TEXT></TEXT>
+	</BMBUTTON>
+
+</XML>

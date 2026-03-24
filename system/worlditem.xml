@@ -1,0 +1,498 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+		<WORLDITEM id="01" name="hp01">
+			<TYPE>hp</TYPE>
+			<TIME>3000</TIME>
+			<AMOUNT>10</AMOUNT>
+			<MODELNAME>red</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="02" name="hp02">
+			<TYPE>hp</TYPE>
+			<TIME>5000</TIME>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>red</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="03" name="hp03">
+			<TYPE>hp</TYPE>
+			<TIME>10000</TIME>
+			<AMOUNT>50</AMOUNT>
+			<MODELNAME>red</MODELNAME>
+		</WORLDITEM>
+
+		<WORLDITEM id="04" name="ap01">
+			<TYPE>ap</TYPE>
+			<TIME>3000</TIME>
+			<AMOUNT>10</AMOUNT>
+			<MODELNAME>green</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="05" name="ap02">
+			<TYPE>ap</TYPE>
+			<TIME>3000</TIME>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>green</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="06" name="ap03">
+			<TYPE>ap</TYPE>
+			<TIME>10000</TIME>
+			<AMOUNT>50</AMOUNT>
+			<MODELNAME>green</MODELNAME>
+		</WORLDITEM>
+
+		<WORLDITEM id="07" name="bullet01">
+			<TYPE>bullet</TYPE>
+			<TIME>3000</TIME>
+			<AMOUNT>1</AMOUNT>
+			<MODELNAME>yellow</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="08" name="bullet02">
+			<TYPE>bullet</TYPE>
+			<TIME>3000</TIME>
+			<AMOUNT>2</AMOUNT>
+			<MODELNAME>yellow</MODELNAME>
+		</WORLDITEM>
+
+
+<!-- 서버 뿌려주는 아이템 id가 51이상이어야 한다. id 바뀌면 안됨 -->
+		<WORLDITEM id="51" name="itembox">
+			<TYPE>quest</TYPE>
+			<TIME>3000</TIME>
+			<AMOUNT>2</AMOUNT>
+			<MODELNAME>itembox</MODELNAME>
+		</WORLDITEM>
+
+
+<!-- 플레이어가 뿌려주는 아이템 id는 100 이상이어야함 -->
+		<WORLDITEM id="100" name="medikit">
+			<TYPE>hp</TYPE>
+			<AMOUNT>10</AMOUNT>
+			<MODELNAME>medikit</MODELNAME>
+		</WORLDITEM>
+
+		<WORLDITEM id="110" name="repairkit">
+			<TYPE>ap</TYPE>
+			<AMOUNT>10</AMOUNT>
+			<MODELNAME>repairkit</MODELNAME>
+		</WORLDITEM>
+
+		<WORLDITEM id="111" name="bulletkit">
+			<TYPE>bullet</TYPE>
+			<AMOUNT>1</AMOUNT>
+			<MODELNAME>bulletkit</MODELNAME>
+		</WORLDITEM>
+
+		<WORLDITEM id="120" name="samgak01">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>7</AMOUNT>
+			<MODELNAME>samgak01</MODELNAME>
+		</WORLDITEM>
+
+		<WORLDITEM id="121" name="candy">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>8</AMOUNT>
+			<MODELNAME>candy</MODELNAME>
+		</WORLDITEM>
+
+		<WORLDITEM id="122" name="chocobar">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>8</AMOUNT>
+			<MODELNAME>chocobar</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="130" name="medickit_rx">
+			<TYPE>hp</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>medickit_rx</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="131" name="repairkit">
+			<TYPE>ap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>repairkit_rx</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="132" name="Collisions_Pizza">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>Collisions_Pizza</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="405" name="doritos">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>doritos</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="406" name="silver_skittles">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>silver_skittles</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="407" name="dino_med">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>dino_med</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="408" name="preto_med">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>preto_med</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="409" name="game_med">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>game_med</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="411" name="mochila_med">
+			<TYPE>hp</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>mochila_med</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="412" name="woman_med">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>20</AMOUNT>
+			<MODELNAME>woman_med</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="413" name="balao_med">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>20</AMOUNT>
+			<MODELNAME>balao_med</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="415" name="fruts_med">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>13</AMOUNT>
+			<MODELNAME>fruts_med</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="416" name="abacaxi_med">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>22</AMOUNT>
+			<MODELNAME>abacaxi_med</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="414" name="damagekit">
+			<TYPE>hp</TYPE>
+			<AMOUNT>-25</AMOUNT>
+			<MODELNAME>damagekit</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="152" name="Yellowstickle">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>30</AMOUNT>
+			<MODELNAME>Yellowstickle</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="133" name="Doritos_Nacho">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>Doritos_Nacho</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="143" name="Nestle1Bar">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>20</AMOUNT>
+			<MODELNAME>Nestle1Bar</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="134" name="popstickle">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>popstickle</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="135" name="bozomed">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>bozomed</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="136" name="Blazin_Buffalo">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>Blazin_Buffalo</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="137" name="Cool_Ranch">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>Cool_Ranch</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="138" name="RedMushroom">
+			<TYPE>hp</TYPE>
+			<AMOUNT>20</AMOUNT>
+			<MODELNAME>RedMushroom</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="139" name="GreenMushroom">
+			<TYPE>ap</TYPE>
+			<AMOUNT>20</AMOUNT>
+			<MODELNAME>GreenMushroom</MODELNAME>
+		</WORLDITEM>
+]               <WORLDITEM id="140" name="bola">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>bola</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="141" name="SpongebobMed">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>SpongebobMed</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="142" name="HersheyBar">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>20</AMOUNT>
+			<MODELNAME>HersheyBar</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="152" name="mj">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>mj</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="153" name="fish_xxt">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>fish_xxt</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="154" name="poke">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>poke</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="155" name="Cocamed">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>10</AMOUNT>
+			<MODELNAME>Cocamed</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="156" name="Fantamed">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>10</AMOUNT>
+			<MODELNAME>Fantamed</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="157" name="Monitormed">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>Monitormed</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="158" name="ps3">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>ps3</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="159" name="ef_prop">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>30</AMOUNT>
+			<MODELNAME>ef_prop</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="160" name="ap_green">
+			<TYPE>ap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>ap_green</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="161" name="hp_red">
+			<TYPE>hp</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>hp_red</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="162" name="bacardi">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>bacardi</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="163" name="BagCoca">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>BagCoca</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="164" name="Skol">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>Skol</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="165" name="Smirnoff">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>Smirnoff</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="166" name="CaixaLeite">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>CaixaLeite</MODELNAME>
+		</WORLDITEM>
+                <WORLDITEM id="167" name="Celmed">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>Celmed</MODELNAME>
+		</WORLDITEM>
+    <WORLDITEM id="124" name="portal">   <!-- id를 바꾸면 소스도 바꿔야 한다. -->
+			<TYPE>hpap</TYPE>
+			<AMOUNT>-100</AMOUNT>
+			<MODELNAME>portal</MODELNAME>
+		 </WORLDITEM>
+    <WORLDITEM id="157" name="damagekit">
+			<TYPE>hp</TYPE>
+			<AMOUNT>-25</AMOUNT>
+			<MODELNAME>damagekit</MODELNAME>
+		</WORLDITEM>
+    <WORLDITEM id="158" name="ef_partal">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>15</AMOUNT>
+			<MODELNAME>ef_partal</MODELNAME>
+		</WORLDITEM>
+
+   <WORLDITEM id="159" name="ef_pqrtal">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>16</AMOUNT>
+			<MODELNAME>ef_pqrtal</MODELNAME>
+		</WORLDITEM>
+
+   <WORLDITEM id="160" name="ef_red">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>16</AMOUNT>
+			<MODELNAME>ef_red</MODELNAME>
+		</WORLDITEM>
+
+   <WORLDITEM id="161" name="ef_green">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>16</AMOUNT>
+			<MODELNAME>ef_green</MODELNAME>
+		</WORLDITEM>
+
+   <WORLDITEM id="162" name="ef_yellow">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>16</AMOUNT>
+			<MODELNAME>ef_yellow</MODELNAME>
+		</WORLDITEM>
+		
+   <WORLDITEM id="192" name="med_field">
+			<TYPE>hp</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>med_field</MODELNAME>
+		</WORLDITEM>
+
+   <WORLDITEM id="194" name="med_fronze">
+			<TYPE>ap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>med_fronze</MODELNAME>
+		</WORLDITEM>
+
+   <WORLDITEM id="196" name="playmed">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>playmed</MODELNAME>
+		</WORLDITEM>		
+          
+   <WORLDITEM id="205" name="confrutos">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>confrutos</MODELNAME>
+		</WORLDITEM>	
+		
+   <WORLDITEM id="208" name="Mushroomhue">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>Mushroomhue</MODELNAME>
+		</WORLDITEM>	
+		
+   <WORLDITEM id="209" name="51med">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>51med</MODELNAME>
+		</WORLDITEM>	
+
+   <WORLDITEM id="217" name="medfreeap">
+			<TYPE>ap</TYPE>
+			<AMOUNT>9</AMOUNT>
+			<MODELNAME>medfreeap</MODELNAME>
+		</WORLDITEM>
+   <WORLDITEM id="218" name="medfreehp">
+			<TYPE>hp</TYPE>
+			<AMOUNT>9</AMOUNT>
+			<MODELNAME>medfreehp</MODELNAME>
+		</WORLDITEM>
+   <WORLDITEM id="219" name="sayajin5">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>34</AMOUNT>
+			<MODELNAME>sayajin5</MODELNAME>
+		</WORLDITEM>
+   <WORLDITEM id="216" name="med_lol">
+			<TYPE>hpap</TYPE>
+			<AMOUNT>25</AMOUNT>
+			<MODELNAME>med_lol</MODELNAME>
+		</WORLDITEM>	
+
+
+
+<!-- 서버와 통신하지 않는 아이템 -->
+		<WORLDITEM id="201" name="portal">   <!-- id를 바꾸면 소스도 바꿔야 한다. -->
+			<TYPE>client</TYPE>
+			<TIME>3000</TIME>
+			<MODELNAME>portal</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="202" name="portre">   <!-- id를 바꾸면 소스도 바꿔야 한다. -->
+			<TYPE>client</TYPE>
+			<TIME>3000</TIME>
+			<MODELNAME>portre</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="203" name="partal">   <!-- id를 바꾸면 소스도 바꿔야 한다. -->
+			<TYPE>client</TYPE>
+			<TIME>3000</TIME>
+			<MODELNAME>partal</MODELNAME>
+		</WORLDITEM>
+		<WORLDITEM id="204" name="pirtal">   <!-- id를 바꾸면 소스도 바꿔야 한다. -->
+			<TYPE>client</TYPE>
+			<TIME>3000</TIME>
+			<MODELNAME>pirtal</MODELNAME>
+		</WORLDITEM>
+
+		
+		<MeshInfo>
+			<AddWorldItemElu name ="yellow">
+				<AddBaseModel name ="yellow" filename="model/worlditem/ef_yellow.elu"/>
+				<AddAnimation name="play" filename="model/worlditem/ef_yellow.elu.ani" motion_type="0" motion_loop_type="loop" />
+			</AddWorldItemElu>	
+			
+			<AddWorldItemElu name ="red">
+				<AddBaseModel name ="red" filename="model/worlditem/ef_red.elu"/>
+				<AddAnimation name="play" filename="model/worlditem/ef_red.elu.ani" motion_type="0" motion_loop_type="loop" />
+			</AddWorldItemElu>	
+			
+			<AddWorldItemElu name ="green">
+				<AddBaseModel name ="green" filename="model/worlditem/ef_green.elu"/>
+				<AddAnimation name="play" filename="model/worlditem/ef_green.elu.ani" motion_type="0" motion_loop_type="loop" />
+			</AddWorldItemElu>	
+
+			<!-- 메디킷 -->
+			<AddWorldItemElu name ="medikit">
+				<AddBaseModel name ="medikit" filename="model/weapon/item/medikit.elu"/>
+			</AddWorldItemElu>	
+
+			<!-- 리페어킷 -->
+			<AddWorldItemElu name ="repairkit">
+				<AddBaseModel name ="repairkit" filename="model/weapon/item/repairkit.elu"/>
+			</AddWorldItemElu>
+
+			<!-- 리페어킷 -->
+			<AddWorldItemElu name ="Nestle1Bar">
+				<AddBaseModel name ="Nestle1Bar" filename="model/weapon/Donate/item/repairkit.elu"/>
+			</AddWorldItemElu>	
+	
+
+			<!-- 탄창킷 -->
+			<AddWorldItemElu name ="bulletkit">
+				<AddBaseModel name ="bulletkit" filename="model/weapon/item/medickit_samgak01.elu"/>
+			</AddWorldItemElu>	
+
+			<!-- 삼각김밥 -->
+			<AddWorldItemElu name ="samgak01">
+				<AddBaseModel name ="samgak01" filename="model/weapon/item/medickit_samgak01.elu"/>
+			</AddWorldItemElu>	
+
+			<!-- 삼각김밥 -->
+			<AddWorldItemElu name ="chocobar">
+				<AddBaseModel name ="chocobar" filename="model/weapon/item/chocobar.elu"/>
+			</AddWorldItemElu>	
+
+      <!-- 포탈 -->
+			<AddWorldItemElu name ="portal">
+				<AddBaseModel name ="portal" filename="model/worlditem/ef_portal.elu"/>
+				<AddAnimation name="play" filename="model/worlditem/ef_portal.elu.ani" motion_type="0" motion_loop_type="loop" />
+			</AddWorldItemElu>	
+
+			<!-- 아이템박스 -->
+			<AddWorldItemElu name ="itembox">
+				<AddBaseModel name ="itembox" filename="model/worlditem/ef_box.elu"/>
+				<AddAnimation name="play" filename="model/worlditem/ef_box_open.elu.ani" motion_type="0" motion_loop_type="lastframe" />
+				<AddAnimation name="playloop" filename="model/worlditem/ef_box_opened.elu.ani" motion_type="0" motion_loop_type="loop" />
+			</AddWorldItemElu>	
+						
+			<AddWorldItemElu name ="baseEffect">
+				<AddBaseModel name ="baseEffect" filename="model/worlditem/ef_prop.elu"/>
+				<AddAnimation name="play" filename="model/worlditem/ef_prop.elu.ani" motion_type="0" motion_loop_type="loop" />
+			</AddWorldItemElu>	
+		</MeshInfo>
+</XML>
+
